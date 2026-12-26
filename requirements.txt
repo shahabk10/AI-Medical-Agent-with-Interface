@@ -1,1 +1,9 @@
-pip install streamlit google-genai fpdf gtts pillow streamlit-folium folium streamlit-lottie requests
+streamlit
+google-genai
+fpdf
+gtts
+pillow
+streamlit-folium
+folium
+streamlit-lottie
+requests
